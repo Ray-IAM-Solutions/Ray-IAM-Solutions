@@ -6,16 +6,6 @@ I am  an IAM entusiast developing practical skills in identity administration, a
 
 My goal is to help organizations protect their users, systems, and business resources through secure identity and access manement practices.
 
-## 📚 Skills I'am Developing
-
-- Microsoft Active Directory administartion
-- Users and group management
-- Organizational Units (OUs) and Group Policy
-- Role-Based Access Control (RBAC)
-- Least Privilege and access reviews
-- Joiner, Mover, and Leaver (JML) processes
-- PowerShell fundamentals
-- Microsoft Entra ID and cloud identity security 
 
 ## 🛠️ Tools
 - Windows Server
@@ -25,6 +15,16 @@ My goal is to help organizations protect their users, systems, and business reso
 - Basic PowerShell - currently learning
 - GitHub
 - Microsoft Entra ID (learning lab) - currently learning
+
+## 📚 Enterprise Identity & Access Management (IAM) with AD DS
+
+- Identity Provisioning
+- Access Management
+- Identity Lifecycle
+- Security and Governance
+
+
+
 
   # 📁 Featured Work
   Explore my repositories for lab documentation, screenshots, and configuration steps, test results, and security recommendations.
