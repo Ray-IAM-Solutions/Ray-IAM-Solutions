@@ -19,12 +19,10 @@ My goal is to help organizations protect their users, systems, and business reso
 
 ## 📚 Enterprise Identity & Access Management (IAM) with AD DS
 
-- Identity Provisioning
-- Access Management
-- Identity Lifecycle
-- Security and Governance
-
-
+- [Identity Provisioning](https://github.com/joshmadakor1/Algorithms-Practice)
+- [Access Management](https://github.com/joshmadakor1/Algorithms-Practice)
+- [Identity Lifecycle](https://github.com/joshmadakor1/Algorithms-Practice)
+- [Security and Governance](https://github.com/joshmadakor1/Algorithms-Practice)
 
 ## 🎯 Career Goal
   To grow into and IAM Analyst, Identity Administrator, or Junior Identity Security Engineer role.
