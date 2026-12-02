@@ -19,7 +19,7 @@ My goal is to help organizations protect their users, systems, and business reso
 
 ## 📚 Enterprise Identity & Access Management (IAM) with AD DS
 
-- [Identity Provisioning](https://github.com/joshmadakor1/Algorithms-Practice)
+- [Identity Provisioning](https://github.com/Ray-IAM-Solutions/Identity-Provisioning/edit/main/README.md)
 - [Access Management](https://github.com/joshmadakor1/Algorithms-Practice)
 - [Identity Lifecycle](https://github.com/joshmadakor1/Algorithms-Practice)
 - [Security and Governance](https://github.com/joshmadakor1/Algorithms-Practice)
