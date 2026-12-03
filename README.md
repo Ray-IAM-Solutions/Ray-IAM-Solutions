@@ -13,11 +13,14 @@ My goal is to help organizations protect their users, systems, and business reso
 - All on VirtualBox
 
 
+
+
+## 📚 Project Title: Enterprise Identity & Access Management (IAM) with AD DS
+
+
 ## 📁 Featured Work
-   Explore my repositories for lab documentation, screenshots, and configuration steps, test results, and security recommendations.
 
-
-## 📚 Enterprise Identity & Access Management (IAM) with AD DS
+Explore my repositories for lab documentation, screenshots, and configuration steps, test results, and security recommendations.
 
 - [Identity Provisioning](https://github.com/Ray-IAM-Solutions/Identity-Provisioning/tree/main)
 - [Access Management](https://github.com/joshmadakor1/Algorithms-Practice)
