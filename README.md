@@ -6,13 +6,13 @@ I am  an IAM enthusiast developing practical skills in identity administration, 
 
 My goal is to help organizations protect their users, systems, and business resources through secure identity and access management practices.
 
-## 📚Project Title: Project Title: Enterprise Identity & Access Management (IAM) with AD DS
+## 📚Project Title: Enterprise Identity & Access Management (IAM) with AD DS
 
 # Lab Environment & Technologies
 The project was implemented in a virtualized Windows Server environment using Oracle VirtualBox, simulating a small enterprise IT infrastructure.
 # Technologies Used:
 •	Oracle VirtualBox: Virtualization platform for building and managing the lab environment.
-•	Windows Server 2019: Active Directory Domain Services (AD DS), user and group management, Organizational Units (OUs), DNS and Group Policy administration.
+•	Windows Server 2019: Active Directory Domain Services (AD DS), user and group management, Organizational Units (OUs), DNS, DHCP and Group Policy administration.
 •	Windows 10 Client: Domain-joined workstation used to test user authentication, access permissions and domain-based security policies.
 # Environment Architecture:
 A simulated client-server infrastructure demonstrating practical IAM administration, centralized identity management and secure access control in an enterprise environment.
@@ -20,7 +20,7 @@ A simulated client-server infrastructure demonstrating practical IAM administrat
 
 ## 📁 Featured Work
 
-Explore my repositories for lab documentation, screenshots, and configuration steps, test results, and security recommendations.
+Explore my repositories for practical IAM projects, implementation screenshots, configuration procedures, testing results, and security recommendations.
 
 - [Identity Provisioning](https://github.com/Ray-IAM-Solutions/Identity-Provisioning/tree/main)
 - [Access Management](https://github.com/joshmadakor1/Algorithms-Practice)
