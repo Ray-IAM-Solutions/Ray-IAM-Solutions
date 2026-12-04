@@ -24,7 +24,7 @@ Explore my repositories for practical IAM projects, implementation screenshots, 
 
 - [Identity Provisioning](https://github.com/Ray-IAM-Solutions/Identity-Provisioning/tree/main)
 - [Access Management](https://github.com/Ray-IAM-Solutions/Access-Management)
-- [Identity Lifecycle](https://github.com/joshmadakor1/Algorithms-Practice)
+- [Identity Lifecycle](https://github.com/Ray-IAM-Solutions/Identity-Lifecycle-Management)
 - [Security and Governance](https://github.com/joshmadakor1/Algorithms-Practice)
 
 ## 🎯 Career Goal
