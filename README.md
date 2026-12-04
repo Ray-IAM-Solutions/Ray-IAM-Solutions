@@ -9,7 +9,7 @@ My goal is to help organizations protect their users, systems, and business reso
 ## 📚Project Title: Enterprise Identity & Access Management Implementation Using Active Directory
 
 # Lab Environment & Technologies
-The project was implemented in a virtualized Windows Server environment using Oracle VirtualBox, simulating a small enterprise IT infrastructure.
+This project is implemented in a virtualized Windows Server environment using Oracle VirtualBox, simulating a small enterprise IT infrastructure.
 # Technologies Used:
 -	Oracle VirtualBox: Virtualization platform for building and managing the lab environment. 
 -	Windows Server 2019: Active Directory Domain Services (AD DS), user and group management, Organizational Units (OUs), DNS, DHCP and Group Policy administration.
