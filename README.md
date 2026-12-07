@@ -22,6 +22,7 @@ A simulated client-server infrastructure demonstrating practical IAM administrat
 
 Explore my repositories for practical IAM projects, implementation screenshots, configuration procedures, testing results, and security recommendations.
 
+- [Identity Account Management](https://github.com/Ray-IAM-Solutions/Identity-Provisioning/tree/main)
 - [Identity Provisioning](https://github.com/Ray-IAM-Solutions/Identity-Provisioning/tree/main)
 - [Access Management](https://github.com/Ray-IAM-Solutions/Access-Management)
 - [Identity Lifecycle](https://github.com/Ray-IAM-Solutions/Identity-Lifecycle-Management)
